@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://nrahulteja.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-nrahulteja.vercel.app-c5ff4a?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio" />
+  <a href="https://nrahulteja.me/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-nrahulteja.me-c5ff4a?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/nallarahulteja" target="_blank">
