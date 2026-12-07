@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-label="Open to SDE and AI engineer roles. Main skills and top three projects.">
+<style>text{font-family:'JetBrains Mono','Consolas','DejaVu Sans Mono',monospace;font-size:13px;fill:#e5e5e5}.a{fill:#c5ff4a}.g{fill:#7a7a7a}.p{fill:#c5ff4a;font-size:10px}rect{fill:#060606;stroke:#252525}</style>
+<rect x="0.5" y="0.5" width="799" height="81"/>
+<rect x="0.5" y="90.5" width="799" height="109"/>
+<rect x="0.5" y="208.5" width="799" height="121"/>
+<text class="p" x="6" y="14">+</text><text class="p" x="788" y="14">+</text>
+<text class="p" x="6" y="104">+</text><text class="p" x="788" y="104">+</text>
+<text class="p" x="6" y="222">+</text><text class="p" x="788" y="222">+</text>
+<text class="a" x="24" y="32">&gt; open_to</text>
+<text x="24" y="62" style="font-size:18px">Software Development Engineer / AI Engineer</text>
+<text class="g" x="776" y="62" text-anchor="end" style="font-size:11px">Hyderabad · Bengaluru · Pune · Remote</text>
+<text class="a" x="24" y="122">&gt; stack</text>
+<text class="g" x="24" y="146">backend</text><text x="130" y="146">Java · Spring Boot · Python · FastAPI · SQL · REST APIs</text>
+<text class="g" x="24" y="166">ai</text><text x="130" y="166">RAG · LangGraph · LLM applications</text>
+<text class="g" x="24" y="186">web + ops</text><text x="130" y="186">TypeScript · Angular · React · Docker</text>
+<text class="a" x="24" y="240">&gt; top_projects</text>
+<text class="a" x="24" y="264">01</text><text x="58" y="264">agentassure</text><text class="g" x="200" y="264">turns AI agent failures into regression tests</text>
+<text class="a" x="24" y="286">02</text><text x="58" y="286">llm-pipeline</text><text class="g" x="200" y="286">RAG load-tested under LLM rate limits</text>
+<text class="a" x="24" y="308">03</text><text x="58" y="308">paynudge-mcp</text><text class="g" x="200" y="308">invoicing app with a remote MCP server</text>
+</svg>
