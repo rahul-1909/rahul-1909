@@ -18,6 +18,8 @@
   <a href="https://github.com/rahul-1909/llm-pipeline-under-rate-limits"><code>02 llm-pipeline</code></a>
   &nbsp;
   <a href="https://github.com/rahul-1909/paynudge-mcp"><code>03 paynudge-mcp</code></a>
+  &nbsp;
+  <a href="https://splitboard.nrahulteja19.workers.dev"><code>04 splitboard (live)</code></a>
 </p>
 
 <p align="center">
