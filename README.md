@@ -9,6 +9,18 @@
 </p>
 
 <p align="center">
+  <img alt="Open to SDE and AI engineer roles. Java, Spring Boot, Python, FastAPI, SQL, RAG, LangGraph, TypeScript, Angular, React, Docker." src="./focus.svg" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/rahul-1909/agentassure"><code>01 agentassure</code></a>
+  &nbsp;
+  <a href="https://github.com/rahul-1909/llm-pipeline-under-rate-limits"><code>02 llm-pipeline</code></a>
+  &nbsp;
+  <a href="https://github.com/rahul-1909/paynudge-mcp"><code>03 paynudge-mcp</code></a>
+</p>
+
+<p align="center">
   <a href="https://nrahulteja.me/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-nrahulteja.me-c5ff4a?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio" />
   </a>
